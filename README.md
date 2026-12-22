@@ -39,4 +39,5 @@ Second-year Software Development student at EFET, Agadir.
 
 ## 𝘾𝙤𝙣𝙩𝙖𝙘𝙩
 
-[sirdablight@gmail.com](mailto:sirdablight@gmail.com)
+- Email: [sirdablight@gmail.com](mailto:sirdablight@gmail.com)
+- Website: [winter-meadow-e7a4.hadahamza31.workers.dev/](https://winter-meadow-e7a4.hadahamza31.workers.dev/)
