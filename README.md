@@ -1,26 +1,18 @@
-<table>
-  <tr>
-    <td width="70%" valign="top">
-      <h2>𝘼𝙗𝙤𝙪𝙩 𝙈𝙚</h2>
-      <p>
-        Software developer focused on C# / .NET, backend engineering
-        and software architecture. Interested in C++, system design,
-        and minimal frontend development.
-      </p>
-      <p>
-        Second-year Software Development student at EFET, Agadir.
-      </p>
-    </td>
-    <td width="30%" align="right" valign="top">
-      <img src="images/Highwaysonversioncalm.png" width="250" alt="">
-    </td>
-  </tr>
-</table>
+## 𝘼𝙗𝙤𝙪𝙩 𝙈𝙚
+
+<img align="right" src="images/Highwaysonversioncalm.png" width="250" alt="">
+
+Software developer focused on C# / .NET, backend engineering and software architecture.
+
+Interested in C++, system design, and minimal frontend development.
+
+Second-year Software Development student at EFET, Agadir.
+
 <br clear="right">
 
 ## 𝙎𝙩𝙖𝙘𝙠
 
-<img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,postgres,git,github,html,css&theme=dark" alt="C#, C++, .NET, PostgreSQL, Git, GitHub, HTML, CSS">
+<img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,postgres,git,github,html,css&theme=dark" alt="Tech stack">
 
 `ASP.NET Core` `Entity Framework Core` `HTMX` `SQL`
 
@@ -47,4 +39,4 @@
 
 ## 𝘾𝙤𝙣𝙩𝙖𝙘𝙩
 
-[sirdablight@gmail.com](mailto:sirdablight@gmail.com) · 
+[sirdablight@gmail.com](mailto:sirdablight@gmail.com)
