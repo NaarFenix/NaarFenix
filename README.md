@@ -1,12 +1,21 @@
-<img align="right" src="images/Highwaysonversioncalm.png" width="250" alt="">
-
-# 𝘼𝙗𝙤𝙪𝙩 𝙈𝙚
-
-Software developer focused on C# / .NET, backend engineering and software architecture.
-Interested in C++, system design, and minimal frontend development.
-
-Second-year Software Development student at EFET, Agadir.
-
+<table>
+  <tr>
+    <td width="70%" valign="top">
+      <h2>𝘼𝙗𝙤𝙪𝙩 𝙈𝙚</h2>
+      <p>
+        Software developer focused on C# / .NET, backend engineering
+        and software architecture. Interested in C++, system design,
+        and minimal frontend development.
+      </p>
+      <p>
+        Second-year Software Development student at EFET, Agadir.
+      </p>
+    </td>
+    <td width="30%" align="right" valign="top">
+      <img src="images/Highwaysonversioncalm.png" width="250" alt="">
+    </td>
+  </tr>
+</table>
 <br clear="right">
 
 ## 𝙎𝙩𝙖𝙘𝙠
