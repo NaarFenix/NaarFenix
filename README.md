@@ -38,4 +38,4 @@ Second-year Software Development student at EFET, Agadir.
 
 ## 𝘾𝙤𝙣𝙩𝙖𝙘𝙩
 
-[sirdablight@gmail.com](mailto:sirdablight@gmail.com) · [github.com/NaarFenix](https://github.com/NaarFenix)
+[sirdablight@gmail.com](mailto:sirdablight@gmail.com) · 
